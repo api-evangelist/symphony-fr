@@ -64,9 +64,9 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Symphony is a French meal‑delivery service that offers personalized, nutritionally‑balanced meals prepared by private chefs and delivered to customers’ doors. Founded in 2019 by two engineers, the company combines technology and culinary expertise to tailor menus to individual goals, dietary restrictions, and preferences, targeting professionals, athletes, and health‑focused consumers. It operates across France, providing flexible subscription‑free plans and emphasizing high‑quality ingredients without additives.
+Symphony provides personalized, chef‑crafted meals delivered to customers in France. Founded in 2019 by two engineers, the service uses nutrition algorithms and AI to tailor menus to individual dietary preferences, goals, and constraints. Meals cost between €4 and €11, include delivery, and are sourced primarily from French producers. The company emphasizes quality, additive‑free ingredients, and a subscription‑free model, catering to entrepreneurs, athletes, and office teams.
 
-**Areas:** Meal Delivery · Nutrition · Personalized Meals · French Startup · Health Tech
+**Areas:** Food · Meal Delivery · Nutrition · AI · France
 
 ## Symphony on APIs.io
 
@@ -74,10 +74,10 @@ Everything profiled for Symphony is published on APIs.io rather than in this rep
 
 ### APIs (4)
 
-- [Symphony Baskets API](https://apis.io/apis/symphony-fr/symphony-fr-baskets-api/) — The Baskets API from Symphony, for baskets.
-- [Symphony Ingredients API](https://apis.io/apis/symphony-fr/symphony-fr-ingredients-api/) — The Ingredients API from Symphony, for ingredients.
-- [Symphony Recipes API](https://apis.io/apis/symphony-fr/symphony-fr-recipes-api/) — The Recipes API from Symphony, for recipes.
-- [Symphony Users API](https://apis.io/apis/symphony-fr/symphony-fr-users-api/) — The Users API from Symphony, for users.
+- [Symphony Baskets API](https://apis.io/apis/symphony-fr/symphony-fr-baskets-api/) — The Baskets API from Symphony — 2 operation(s) for baskets.
+- [Symphony Ingredients API](https://apis.io/apis/symphony-fr/symphony-fr-ingredients-api/) — The Ingredients API from Symphony — 1 operation(s) for ingredients.
+- [Symphony Recipes API](https://apis.io/apis/symphony-fr/symphony-fr-recipes-api/) — The Recipes API from Symphony — 3 operation(s) for recipes.
+- [Symphony Users API](https://apis.io/apis/symphony-fr/symphony-fr-users-api/) — The Users API from Symphony — 1 operation(s) for users.
 
 ### Published properties
 
@@ -132,18 +132,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 48.1** — developing · rubric 0.29.0 · scored 2026-11-26
+**Kin Score 47.3** — developing · rubric 0.27.0 · scored 2026-11-26
 
 | Facet | Score |
 |---|---|
-| Discoverability | 66.1 |
-| Contract quality | 68.8 |
+| Discoverability | 57.1 |
+| Contract quality | 60.9 |
 | Contract governance | 79.1 |
 | Operational transparency | 0.0 |
 | Developer ergonomics | 44.5 |
-| Access clarity | 27.7 |
+| Access clarity | 34.2 |
 
-**Agent readiness 51.6** — agent-ready (gated down from agent-native)
+**Agent readiness 52.7** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -169,11 +169,8 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Pagination Ratio | na |
 | Operation Distinctiveness | distinct |
 | MCP Tool Quality | na |
-| Onboarding Descriptor | — |
-| Dns Aid Index | na |
-| Markdown Negotiation | na |
 
-**Regulatory alignment 14.8** — Health
+**Regulatory alignment 22.7** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/symphony-fr/](https://apis.io/providers/symphony-fr/).
 
